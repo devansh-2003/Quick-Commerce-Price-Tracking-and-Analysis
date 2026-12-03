@@ -1,0 +1,14 @@
+pincode,area_name,city,tier,notes
+110017,Saket,Delhi,affluent,"Rich - upscale South Delhi locality, malls and premium housing nearby"
+110075,Dwarka Sector 6,Delhi,middle,"Middle-class - large residential sector, families, moderate density"
+110085,Rohini Sector 7,Delhi,competitive,"Dense residential and commercial mix, all 3 apps compete hard here"
+#
+# ---------------------------------------------------------------
+# All 3 pincodes are in DELHI - clean single-city comparison,
+# no cross-state caveat needed for this basket.
+#
+# TIER MEANINGS:
+#   affluent    = rich neighbourhood -> tests H2 (do they charge more here?)
+#   middle      = typical middle-class area -> baseline comparison
+#   competitive = dense area, all 3 apps fight hard -> tests discount depth
+# ---------------------------------------------------------------

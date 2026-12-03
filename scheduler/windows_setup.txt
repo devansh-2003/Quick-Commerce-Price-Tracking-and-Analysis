@@ -1,0 +1,17 @@
+============================================================
+SCHEDULING ON WINDOWS  (Task Scheduler)
+============================================================
+Goal: run at 9am, 2pm, 9pm daily. Create THREE tasks (one per time).
+
+STEP 1 — Start > search "Task Scheduler" > open.
+STEP 2 — right side > "Create Basic Task..."
+STEP 3 — Name: "QC Collection 9am" > Next
+STEP 4 — Trigger: "Daily" > Next > time 09:00 > Next
+STEP 5 — Action: "Start a program" > Next
+STEP 6 — Program/script:  python
+         Add arguments:   run_collection.py
+         Start in:        C:\FULL\PATH\quick-commerce-intel\src
+STEP 7 — Finish. Repeat for 14:00 and 21:00.
+
+TIP: right-click a task > "Run" to test now; check data\raw\ for a new CSV.
+============================================================

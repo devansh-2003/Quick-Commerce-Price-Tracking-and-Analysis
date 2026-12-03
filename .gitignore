@@ -1,0 +1,16 @@
+# live credentials — never commit
+src/curls/curl_blinkit.txt
+src/curls/curl_zepto_*.txt
+src/curls/curl_zepto.txt
+
+# raw API dumps used for local dev only
+test_response_full.json
+test_response_zepto_full.json
+src/test_response_zepto_full.json
+
+# python
+__pycache__/
+*.pyc
+
+# os junk
+.DS_Store

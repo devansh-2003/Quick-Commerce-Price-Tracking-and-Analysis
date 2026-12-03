@@ -1,0 +1,25 @@
+============================================================
+SCHEDULING ON MAC / LINUX  (using cron)
+============================================================
+Goal: run the collection at 9am, 2pm, and 9pm every day.
+
+STEP 1 — find your python path:
+    which python3
+
+STEP 2 — open your crontab (your personal schedule table):
+    crontab -e
+
+STEP 3 — paste these 3 lines (edit the paths to match YOUR machine).
+The 5 fields before the command mean:
+    minute  hour  day-of-month  month  day-of-week
+
+    0 9  * * *  cd /FULL/PATH/quick-commerce-intel/src && /usr/bin/python3 run_collection.py >> ../data/cron.log 2>&1
+    0 14 * * *  cd /FULL/PATH/quick-commerce-intel/src && /usr/bin/python3 run_collection.py >> ../data/cron.log 2>&1
+    0 21 * * *  cd /FULL/PATH/quick-commerce-intel/src && /usr/bin/python3 run_collection.py >> ../data/cron.log 2>&1
+
+STEP 4 — save & exit. Confirm it registered:
+    crontab -l
+
+The ">> ../data/cron.log 2>&1" saves output/errors to a log so you can
+check runs worked — important on your wedding day!
+============================================================
