@@ -1,8 +1,6 @@
 # Quick-Commerce Competitive Intelligence Engine
 ## Business Question & Hypotheses
 
-**Author:** Shitij
-**Date started:** 9 July 2026
 
 ---
 
